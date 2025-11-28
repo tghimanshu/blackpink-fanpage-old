@@ -7,6 +7,10 @@
 </head>
 <body>
 
+	<!--
+		HEADER SECTION
+		Contains the navigation bar and the main hero content.
+	-->
 	<header class="bfp-header">
 		<div class="container">
 			<nav class="bfp-navbar">
@@ -25,6 +29,11 @@
 			<a href="https://www.youtube.com/watch?v=2S24-y0Ij3Y" target="_blank" class="btn btn-primary">Watch On YouTube</a>
 		</section>
 	</header>
+
+	<!--
+		INTRO SECTION
+		Introduces the group with an image and a brief description.
+	-->
 	<section class="bfp-intro">
 		<div class="bfp-intro-img">
 			<img src="https://img.kpopmap.com/2019/04/blackpink-kill-this-love-thoughts-cover.jpg" alt="BlackPink">
@@ -36,7 +45,10 @@
 		<div class="clear-fix"></div>
 	</section><!--- End Of Intro section -->
 
-	<!-- START OF MEMBERS SECTION -->
+	<!--
+		MEMBERS SECTION
+		Displays a list of the group members with their images and roles.
+	-->
 
 	<section class="bfp-members">
 		<div class="bfp-members-header">
@@ -95,7 +107,10 @@
 
 	<!-- END OF MEMBERS SECTION -->
 
-	<!-- START OF YOUTUBE VIDEOS SECTION -->
+	<!--
+		YOUTUBE VIDEOS SECTION
+		Showcases a list of YouTube videos related to the group.
+	-->
 
 	<section class="bfp-ytvideos">
 		<div class="bfp-ytvideos-header">
@@ -140,21 +155,31 @@
 		<div class="clear-fix"></div>
 	</section><!--- End Of Intro section -->
 
-	
+
 
 	<!-- END OF YOUTUBE VIDEOS SECTION -->
-	
 
+
+	<!--
+		FOOTER SECTION
+		Contains copyright information.
+	-->
 	<div class="bfp-footer">
 		<p>CopyRights&copy; 2019, All Rights Reserved.</p>
 	</div>
 
 
+	<!-- Background Video -->
 	<video autoplay loop id="bpktl">
 		<source src="blackpinkktl.mp4#t=1" type="video/mp4">
 	</video>
 	<script type="text/javascript">
-
+		/**
+		 * Sets the volume of the background video.
+		 *
+		 * This script selects the video element with ID 'bpktl' and sets its volume to 0.1 (10%).
+		 * It ensures that the video plays quietly in the background without being too intrusive.
+		 */
 		var vid = document.getElementById('bpktl');
 		vid.volume = 0.1;
 

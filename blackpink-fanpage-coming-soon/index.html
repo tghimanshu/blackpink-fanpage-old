@@ -6,15 +6,30 @@
 	<link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
+	<!--
+		BACKGROUND VIDEO
+		A full-screen background video that plays automatically.
+	-->
 	<video autoplay loop id="bpktl">
 		<source src="blackpinkktl.mp4#t=1" type="video/mp4">
 	</video>
+
+	<!--
+		MAIN CONTENT
+		Centered text content displaying a "Coming Soon" message.
+	-->
 	<div class="content">
 		<h1>BlackPink Kill This Love!</h1>
 		<p>Complete Website Coming Soon.</p>
 	</div>
-	<script type="text/javascript">
 
+	<script type="text/javascript">
+		/**
+		 * Sets the volume of the background video.
+		 *
+		 * This script selects the video element with ID 'bpktl' and sets its volume to 0.1 (10%).
+		 * It ensures that the video plays quietly in the background without being too intrusive.
+		 */
 		var vid = document.getElementById('bpktl');
 		vid.volume = 0.1;
 	</script>
