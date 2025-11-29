@@ -1,10 +1,25 @@
+/*
+	Styles for the "Coming Soon" page.
+	This CSS handles the full-screen background video and the centered content overlay.
+*/
+
+/*
+	Background Video
+	Positions the video to cover the entire viewport and stay fixed in place.
+*/
 #bpktl {
 	position: fixed;
 	right: 0;
 	bottom: 0;
-	min-width: 100%; 
+	min-width: 100%;
 	min-height: 100%;
 }
+
+/*
+	Content Container
+	Centers the text content vertically and horizontally over the video.
+	Adds a semi-transparent background for readability.
+*/
 .content {
 	margin: 0;
 	padding: 0 15px;
@@ -18,10 +33,20 @@
 	text-align: center;
 	font-size: 1.2rem;
 }
+
+/*
+	Heading Styles
+	Removes default padding and margin for tighter spacing.
+*/
 h1 {
 	padding: 0;
 	margin-bottom: 0;
 }
+
+/*
+	Paragraph Styles
+	Increases font size for the "Coming Soon" message.
+*/
 p {
 	font-size: 1.5rem;
 }
